@@ -1,0 +1,91 @@
+{
+  "$schema": "cat-harness-declaration/1.0.0",
+  "name": "mathlib-contrib",
+  "title": "Mathlib Contrib",
+  "directories": [
+    {
+      "id": "folio",
+      "path": "folio/",
+      "graphTypologies": [
+        "folio"
+      ],
+      "description": "The content of Mathlib Contrib — its document, chapters and blocks."
+    },
+    {
+      "id": "references",
+      "path": "folio/references/",
+      "graphTypologies": [
+        "references"
+      ],
+      "description": "The bibliography the volumes cite: one CSL-JSON entry per file, `<key>.json`, each a `folio-reference/v1` Reference node. Bourbaki is the primary source, each French original paired with its English translation; open-access sources (Numdam for EGA, arXiv, authors' free editions) are linked with their terms, never hosted without them. Owner, 2026-12-04: 'these should be proper references, linked, in side panel'."
+    },
+    {
+      "id": "beans",
+      "path": "beans/",
+      "graphTypologies": [
+        "beans"
+      ],
+      "source": {
+        "kind": "branch",
+        "branch": "cat/mathlib-contrib/beans",
+        "keyedBy": "tip"
+      },
+      "description": "This instance's work plan — one Markdown file per bean, managed with the `beans` CLI (`.beans.yml`)."
+    },
+    {
+      "id": "todos",
+      "path": "todos/",
+      "graphTypologies": [
+        "todos"
+      ],
+      "source": {
+        "kind": "branch",
+        "branch": "cat/mathlib-contrib/todos",
+        "keyedBy": "tip"
+      },
+      "description": "People's outstanding items and the feedback raised against blocks; its inner directories are declared by `todos/todos.json`."
+    },
+    {
+      "id": "fsh-guts",
+      "path": "fsh-guts/",
+      "graphTypologies": [
+        "fsh-guts"
+      ],
+      "source": {
+        "kind": "branch",
+        "branch": "cat/mathlib-contrib/fsh-guts",
+        "keyedBy": "tip"
+      },
+      "description": "The trashcan that is kept: deprecated and removed content, each node declaring itself `folio-fsh-guts/v1` with where it came from. Where a cutover deposits the directory it removes from main. Never rendered."
+    },
+    {
+      "id": "translations",
+      "path": "translations/",
+      "graphTypologies": [
+        "translation-sources"
+      ],
+      "description": "The gettext catalogues of the folio's narration, one directory per target locale (ar, es, fr, ru, zh; English is the source). `<locale>/<chapter>.pot` is the template extracted from the chapter's blocks and `<locale>/<chapter>.po` its translation. `quotations.json` records every verbatim quotation (folio-quotations/v1): its original, source language, citation and SHA-256, which every locale keeps byte-for-byte."
+    },
+    {
+      "id": "lean",
+      "path": "lean/",
+      "graphTypologies": [
+        "lean"
+      ],
+      "description": "The Lean KG render of the Mathlib declarations the volumes cite: one thin page per declaration and module, made at site build from Mathlib's published doc-gen4 site by folio-assistant-sci lean-kg-external and lean-kg-publish (.github/folio-tools/build-site.sh). Never committed. Owner, 2026-12-04: 'this was all supposed to be rednered nice lean'.",
+      "coverage": {
+        "visualiser": [
+          {
+            "ref": "en/lean/index.html",
+            "title": "Lean: cited Mathlib declarations",
+            "writer": [
+              ".github/folio-tools/build-site.sh"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "iriBase": "https://litlfred.github.io/mathlib4-comtrib/",
+  "version": "0.1.0"
+}
