@@ -1,0 +1,16 @@
+.lake
+.DS_Store
+__pycache__/
+/_lean/
+/_bib/
+# BEGIN index mounts (generated from index.config.json — do not edit)
+/folio-assistant-sci/
+/folio-assistant-core/
+/cat-harness/
+/cat-harness-tools/
+/bootstrap/
+/bootstrap-tools/
+# END index mounts
+_lean/
+_bib/
+node_modules/

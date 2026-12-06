@@ -1,0 +1,171 @@
+{
+  "$schema": "folio-index-config/v1",
+  "instances": [
+    {
+      "name": "mathlib-contrib",
+      "_comment": "Mathlib-style contributions built on mathlib4, staged for upstream, separate from QOU (owner ruling 2026-11-28; repo created 2026-12-06). contentType paper: blocks cite Mathlib or contrib Lean declarations via lean.ref. Harness mirrors litlfred/mathlib4's, same pins.",
+      "source": {
+        "local": {
+          "at": "."
+        }
+      },
+      "contentType": "paper",
+      "translation": {
+        "defaultLocale": "en",
+        "supportedLocales": [
+          "en",
+          "ar",
+          "es",
+          "fr",
+          "ru",
+          "zh"
+        ]
+      },
+      "voices": {
+        "active": [
+          "milnor",
+          "lean-textbook"
+        ]
+      }
+    },
+    {
+      "name": "folio-assistant-sci",
+      "source": {
+        "remote": {
+          "repository": "litlfred/folio-assistant-sci",
+          "ref": "f0814ca68bd6eb63a9c3a230b8493422bd29fca0",
+          "overrides": {
+            "folio-assistant-sci": {
+              "whole": true
+            }
+          },
+          "trust": {
+            "consent": {
+              "by": "litlfred",
+              "on": "2026-12-04",
+              "ref": "f0814ca68bd6eb63a9c3a230b8493422bd29fca0",
+              "evidence": "Carl (litlfred) tapped 'Yes, pin to PR 264 now' on Dec 4 2026 at 12:36 PM ET, on the card 'Pin the mathlib4 site to sci PR 264 so the Lean pane loads again?' (decision cmsg_01CLiYvjTLE97k3bqmy2GDQMBFa4y9YwXTPwkVLD8R9L9b). The Lean render scripts live only on PR 264's branch until it merges."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "folio-assistant-core",
+      "source": {
+        "remote": {
+          "repository": "litlfred/folio-assistant-core",
+          "ref": "6b098599a3f199e29bdb81bbcb60d82513c92564",
+          "overrides": {
+            "folio-assistant-core": {
+              "whole": true
+            }
+          },
+          "trust": {
+            "consent": {
+              "by": "litlfred",
+              "on": "2026-12-04",
+              "ref": "6b098599a3f199e29bdb81bbcb60d82513c92564",
+              "evidence": "Carl (litlfred) in the QOU project thread, 2026-12-04T15:36Z: 'its using old chrome (e.g. folio pull down)', 'like where is the lean panel? etc...', 'side panel missing lots of fucntionaloty (translation etc)' about https://litlfred.github.io/mathlib4/en/information-theory/index.html. Re-pinned to each layer's main to bring the new block panel (cat-harness #1459)."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "cat-harness",
+      "source": {
+        "remote": {
+          "repository": "litlfred/cat-harness",
+          "ref": "06854685bf58171b7c9ca2d12ff402ef30d9e2ac",
+          "overrides": {
+            "cat-harness": {
+              "whole": true
+            }
+          },
+          "trust": {
+            "consent": {
+              "by": "litlfred",
+              "on": "2026-12-04",
+              "ref": "06854685bf58171b7c9ca2d12ff402ef30d9e2ac",
+              "evidence": "Carl (litlfred) in the QOU project thread, 2026-12-04T15:36Z: 'its using old chrome (e.g. folio pull down)', 'like where is the lean panel? etc...', 'side panel missing lots of fucntionaloty (translation etc)' about https://litlfred.github.io/mathlib4/en/information-theory/index.html. Re-pinned to each layer's main to bring the new block panel (cat-harness #1459)."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "cat-harness-tools",
+      "source": {
+        "remote": {
+          "repository": "litlfred/cat-harness-tools",
+          "ref": "a85f7b1a4134328145c1f74f4fc689f8816eaa1f",
+          "overrides": {
+            "cat-harness-tools": {
+              "whole": true
+            }
+          },
+          "trust": {
+            "consent": {
+              "by": "litlfred",
+              "on": "2026-12-04",
+              "ref": "a85f7b1a4134328145c1f74f4fc689f8816eaa1f",
+              "evidence": "Carl (litlfred) in the QOU project thread, 2026-12-04T15:36Z: 'its using old chrome (e.g. folio pull down)', 'like where is the lean panel? etc...', 'side panel missing lots of fucntionaloty (translation etc)' about https://litlfred.github.io/mathlib4/en/information-theory/index.html. Re-pinned to each layer's main to bring the new block panel (cat-harness #1459)."
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "bootstrap",
+      "source": {
+        "remote": {
+          "repository": "litlfred/bootstrap",
+          "ref": "417192bef3ca2b9d6f3481b41c39f1f747cae57f",
+          "overrides": {
+            "bootstrap": {
+              "whole": true
+            }
+          },
+          "trust": {
+            "consent": {
+              "by": "litlfred",
+              "on": "2026-11-28",
+              "ref": "417192bef3ca2b9d6f3481b41c39f1f747cae57f",
+              "evidence": "litlfred asked in the QOU project thread on 2026-11-28 to harness litlfred/mathlib4 as a KG (https://claude.ai/code/project/chan_01H9cBvdoT3vcjHkS7QAyTqg?thread=cmsg_01H9cBvdoT3vcjHkS7QAyTqg23FanEH1aeTWavqQD3Zwz2)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "bootstrap-tools",
+      "source": {
+        "remote": {
+          "repository": "litlfred/bootstrap-tools",
+          "ref": "979b33c8ec50d1d1150b22a3ad44a9c343fb9761",
+          "overrides": {
+            "bootstrap-tools": {
+              "whole": true
+            }
+          },
+          "trust": {
+            "consent": {
+              "by": "litlfred",
+              "on": "2026-11-28",
+              "ref": "979b33c8ec50d1d1150b22a3ad44a9c343fb9761",
+              "evidence": "litlfred asked in the QOU project thread on 2026-11-28 to harness litlfred/mathlib4 as a KG (https://claude.ai/code/project/chan_01H9cBvdoT3vcjHkS7QAyTqg?thread=cmsg_01H9cBvdoT3vcjHkS7QAyTqg23FanEH1aeTWavqQD3Zwz2)"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "site": {
+    "landing": "folio-assistant-sci",
+    "agentRun": true
+  },
+  "mountApprovers": [
+    "litlfred"
+  ]
+}
